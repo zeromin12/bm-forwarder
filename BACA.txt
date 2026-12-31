@@ -1,0 +1,11 @@
+CARA 1 (PC Windows): pasang Python 3.12 dari python.org, klik dua kali build.bat.
+Hasil: dist\BMForwarder.exe
+
+CARA 2 (tanpa PC Windows untuk build): unggah semua isi folder ke repo GitHub PRIVATE
+(termasuk folder .github), buka tab Actions > Build EXE, lalu unduh artifact BMForwarder.
+
+SEBELUM MENJALANKAN
+- Jalankan schema.sql di Supabase.
+- Ubah .env.example menjadi .env, isi, dan taruh di folder yang sama dengan BMForwarder.exe.
+  (CRON_SECRET tidak perlu diisi.)
+- Jangan bagikan file .env kepada siapa pun.
